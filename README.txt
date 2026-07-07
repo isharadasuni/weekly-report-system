@@ -1,4 +1,6 @@
-WEEKLY REPORT GENERATOR & TEAM DASHBOARD
+WEEKLY REPORT GENERATOR - ASSIGNMENT 
+ID SENADHEERA
+2026 JULY
 ========================================
 
 A full-stack, responsive web application for managing weekly work reports, analyzing team productivity via a manager dashboard, and querying data using an AI assistant.
