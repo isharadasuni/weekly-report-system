@@ -1,0 +1,14 @@
+# Node modules
+node_modules/
+dist/
+.env
+
+# Local database files
+*.sqlite
+database.sqlite
+
+# System files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
